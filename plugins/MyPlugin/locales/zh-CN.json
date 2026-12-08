@@ -1,9 +1,0 @@
-{
-  "schemaVersion": 1,
-  "locale": "zh-CN",
-  "messages": {
-    "window.title": "我的插件",
-    "plugin.description": "显示本次启用以来的游戏更新次数",
-    "ticks.count": "游戏更新次数：{0}"
-  }
-}

@@ -32,12 +32,12 @@ jobs:
           Invoke-WebRequest "https://raw.githubusercontent.com/CabbirdAP/Cabbird/$env:CABBIRD_SDK_TAG/tools/check_plugin_i18n.ps1" -OutFile .temp/check_plugin_i18n.ps1
       - name: Check localization
         shell: pwsh
-        run: pwsh -NoProfile -File .temp/check_plugin_i18n.ps1 -Plugin MyPlugin
+        run: pwsh -NoProfile -File .temp/check_plugin_i18n.ps1 -Plugin KiboEggMarkers
       - name: Configure
         shell: pwsh
         run: cmake --preset windows-vs2022 "-DCabbirdSDK_DIR=$env:GITHUB_WORKSPACE/.temp/dependencies/sdk/lib/cmake/CabbirdSDK"
       - name: Build
-        run: cmake --build --preset windows-relwithdebinfo --target MyPlugin
+        run: cmake --build --preset windows-relwithdebinfo --target KiboEggMarkers
       - name: Package and generate plugin source
         shell: pwsh
         run: |

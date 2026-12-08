@@ -2,7 +2,7 @@
 
 - Read README.md, inspect `git status --short --branch`, and preserve unrelated edits
 - Consume only the installed public Cabbird SDK; do not include host internals
-- Plugin identity, name, author and version come from `plugins/MyPlugin/manifest.json`;
+- Plugin identity, name, author and version come from `plugins/KiboEggMarkers/manifest.json`;
   CMake generates the descriptor metadata from that file
 - User-visible C++ strings must use one SDK Localizer initialized in Load, with English
   fallbacks and matching keys/placeholders in `locales/zh-CN.json`; no Chinese full stops

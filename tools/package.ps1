@@ -12,7 +12,7 @@ if (-not $Repository) { throw 'Specify -Repository OWNER/REPOSITORY for the down
 if ($Repository -notmatch '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$') { throw 'Invalid repository name' }
 Push-Location $root
 try {
-    $manifest = Get-Content plugins/MyPlugin/manifest.json -Raw | ConvertFrom-Json
+    $manifest = Get-Content plugins/KiboEggMarkers/manifest.json -Raw | ConvertFrom-Json
     $version = $manifest.version
     if (-not $Tag) { $Tag = "v$version" }
     if ($Tag -cne "v$version") { throw "Tag $Tag must match manifest version v$version" }
@@ -26,7 +26,7 @@ try {
     # The SDK installer includes the DLL and package data, excluding linker/debug outputs
     cmake --install $BuildDirectory --config RelWithDebInfo --prefix .temp/stage --component GameRuntime
     if ($LASTEXITCODE -ne 0) { throw 'Plugin installation failed' }
-    $package = Join-Path $root '.temp/stage/Cabbird/plugins/MyPlugin'
+    $package = Join-Path $root '.temp/stage/Cabbird/plugins/KiboEggMarkers'
     & (Join-Path $ToolsDirectory 'cabbird-plugin.exe') validate $package
     if ($LASTEXITCODE -ne 0) { throw 'Plugin package validation failed' }
 

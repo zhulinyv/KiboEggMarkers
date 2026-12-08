@@ -4,7 +4,7 @@ project(PluginTemplate LANGUAGES CXX)
 find_package(CabbirdSDK 1 CONFIG REQUIRED)
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 
-set(plugin_manifest "${CMAKE_CURRENT_SOURCE_DIR}/plugins/MyPlugin/manifest.json")
+set(plugin_manifest "${CMAKE_CURRENT_SOURCE_DIR}/plugins/KiboEggMarkers/manifest.json")
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${plugin_manifest}")
 file(READ "${plugin_manifest}" plugin_manifest_json)
 foreach(field IN ITEMS id name author version)
@@ -14,10 +14,13 @@ foreach(field IN ITEMS id name author version)
 endforeach()
 configure_file(cmake/plugin_metadata.hpp.in generated/plugin_metadata.hpp @ONLY)
 
-cabbird_add_plugin(MyPlugin
-    SOURCES plugins/MyPlugin/plugin.cpp
+cabbird_add_plugin(KiboEggMarkers
+    SOURCES plugins/KiboEggMarkers/plugin.cpp
     MANIFEST "${plugin_manifest}"
-    PACKAGE_NAME MyPlugin
-    OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/packages/MyPlugin")
-target_compile_features(MyPlugin PRIVATE cxx_std_20)
-target_include_directories(MyPlugin PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/generated")
+    PACKAGE_NAME KiboEggMarkers
+    OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/packages/KiboEggMarkers")
+target_compile_features(KiboEggMarkers PRIVATE cxx_std_20)
+target_include_directories(KiboEggMarkers PRIVATE
+    "${CMAKE_CURRENT_BINARY_DIR}/generated"
+    "${CMAKE_CURRENT_SOURCE_DIR}/plugins/KiboEggMarkers/include"
+    "${CMAKE_CURRENT_SOURCE_DIR}/plugins/KiboEggMarkers/third_party")
