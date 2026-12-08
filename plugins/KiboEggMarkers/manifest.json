@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "id": "cabbird.kibo-egg-markers",
+  "name": "Kibo Egg Markers",
+  "author": "米",
+  "license": "AGPL-3.0-only",
+  "version": "1.4.12",
+  "description": "Finds Kibo eggs on the current map, marks them with the game native egg icon and distance, and can automatically travel to and pick up every existing egg while closing the acquisition pages.",
+  "entry": "plugin.dll",
+  "api": {
+    "major": 1,
+    "minMinor": 0,
+    "maxMinor": 0
+  },
+  "games": [
+    "ap"
+  ],
+  "builds": [
+    "ap-*"
+  ],
+  "loadPhase": "game-ready",
+  "services": [
+    {
+      "id": "cabbird.core",
+      "minVersion": 1
+    },
+    {
+      "id": "cabbird.ui",
+      "minVersion": 1
+    },
+    {
+      "id": "cabbird.texture",
+      "minVersion": 1,
+      "optional": true
+    },
+    {
+      "id": "cabbird.window",
+      "minVersion": 1
+    },
+    {
+      "id": "cabbird.config",
+      "minVersion": 1
+    },
+    {
+      "id": "cabbird.scheduler",
+      "minVersion": 1
+    },
+    {
+      "id": "cabbird.localization",
+      "minVersion": 1
+    },
+    {
+      "id": "cabbird.unity.il2cpp",
+      "minVersion": 1,
+      "optional": true
+    },
+    {
+      "id": "cabbird.unity.metadata",
+      "minVersion": 1,
+      "optional": true
+    },
+    {
+      "id": "cabbird.unity.dump",
+      "minVersion": 1,
+      "optional": true
+    },
+    {
+      "id": "cabbird.unity.player",
+      "minVersion": 1,
+      "optional": true
+    },
+    {
+      "id": "cabbird.unity.player-teleport",
+      "minVersion": 1,
+      "optional": true
+    },
+    {
+      "id": "cabbird.unity.player-motion",
+      "minVersion": 1,
+      "optional": true
+    },
+    {
+      "id": "cabbird.unity.overlay",
+      "minVersion": 1,
+      "optional": true
+    }
+  ],
+  "capabilities": [
+    "ui",
+    "ui-texture",
+    "ui-window",
+    "ui-overlay",
+    "configuration",
+    "scheduler",
+    "unity-il2cpp",
+    "unity-metadata",
+    "unity-player-snapshot",
+    "unity-player-teleport",
+    "unity-player-motion",
+    "unity-dump",
+    "unity-overlay"
+  ]
+}
