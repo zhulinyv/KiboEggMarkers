@@ -27,7 +27,7 @@ Expand-Archive .temp/dependencies/Cabbird-1.2.1-sdk.zip .temp/dependencies/sdk
 Expand-Archive .temp/dependencies/Cabbird-1.2.1-tools.zip .temp/dependencies/tools
 cmake --preset windows-vs2022 "-DCabbirdSDK_DIR=$PWD/.temp/dependencies/sdk/lib/cmake/CabbirdSDK"
 cmake --build --preset windows-relwithdebinfo --target KiboEggMarkers
-./tools/package.ps1 -Repository zhulinyv/CabbirdPluginTemplate
+./tools/package.ps1 -Repository zhulinyv/KiboEggMarkers
 ```
 
 构建目录是 `.build/windows-vs2022`，可分发 ZIP 与 `pluginmaster.json` 在 `dist/`
@@ -59,7 +59,7 @@ pwsh -NoProfile -File .temp/check_plugin_i18n.ps1 -Plugin KiboEggMarkers
 本仓库的在线插件源直接托管在默认分支：
 
 ```text
-https://raw.githubusercontent.com/zhulinyv/CabbirdPluginTemplate/main/pluginmaster.json
+https://raw.githubusercontent.com/zhulinyv/KiboEggMarkers/main/pluginmaster.json
 ```
 
 其中的条目对应本仓库已发布的 `v1.4.12` ZIP，可在 Cabbird 的 **插件 → 第三方插件** 添加此地址
@@ -81,7 +81,7 @@ git push origin v1.4.12
 发布稳定版本后，用户在 Cabbird 的 **插件 → 第三方插件** 中添加：
 
 ```text
-https://github.com/zhulinyv/CabbirdPluginTemplate/releases/latest/download/pluginmaster.json
+https://github.com/zhulinyv/KiboEggMarkers/releases/latest/download/pluginmaster.json
 ```
 
 这是 JSON 目录直链，不能用仓库首页代替

@@ -9,10 +9,10 @@
     "Games": ["ap"],
     "ApiMajor": 1,
     "Tags": ["ui", "markers"],
-    "RepoUrl": "https://github.com/zhulinyv/CabbirdPluginTemplate",
+    "RepoUrl": "https://github.com/zhulinyv/KiboEggMarkers",
     "IconUrl": "",
-    "DownloadLinkInstall": "https://github.com/zhulinyv/CabbirdPluginTemplate/releases/download/v1.4.12/cabbird.kibo-egg-markers-1.4.12.zip",
-    "DownloadLinkUpdate": "https://github.com/zhulinyv/CabbirdPluginTemplate/releases/download/v1.4.12/cabbird.kibo-egg-markers-1.4.12.zip",
+    "DownloadLinkInstall": "https://github.com/zhulinyv/KiboEggMarkers/releases/download/v1.4.12/cabbird.kibo-egg-markers-1.4.12.zip",
+    "DownloadLinkUpdate": "https://github.com/zhulinyv/KiboEggMarkers/releases/download/v1.4.12/cabbird.kibo-egg-markers-1.4.12.zip",
     "AcceptsFeedback": true
   }
 ]
